@@ -1,5 +1,5 @@
 # 💫 About Me:
-Wania Shahid<br>Full-Stack PHP Laravel Developer | UI/UX Specialist | Data Science Enthusiast<br><br>🚀 I build secure, scalable, and high-performance web & mobile applications that turn ideas into impactful digital experiences.<br><br>💻 Skills & Expertise:<br><br>Full Stack Development: PHP Laravel, Node.js, React.js, C#, Java, WordPress, Drupal<br><br>UI/UX Design: Web & Mobile Interfaces, Wireframes, Prototyping<br><br>Data Science & AI: Python, NumPy, Pandas, Power BI<br><br>Business Solutions: Secure & scalable apps that drive growth<br><br>🌟 Featured Projects:
+Wania Shahid<br>Full-Stack PHP/ Laravel Developer | Code Igniter/ Yii | Python<br><br>🚀 I build secure, scalable, and high-performance web & mobile applications that turn ideas into impactful digital experiences.<br><br>💻 Skills & Expertise:<br><br>Full Stack Development: PHP Laravel, Node.js, React.js, C#, Java, WordPress, Drupal<br><br>UI/UX Design: Web & Mobile Interfaces, Wireframes, Prototyping<br><br>Data Science & AI: Python, NumPy, Pandas, Power BI<br><br>Business Solutions: Secure & scalable apps that drive growth<br><br>🌟 Featured Projects:
 <br><br>[RN Prints ](https://rnprints.com/
 )<br>
 
