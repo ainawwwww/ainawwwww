@@ -1,31 +1,123 @@
-# 💫 About Me:
-Wania Shahid<br>Full-Stack PHP/ Laravel Developer | Code Igniter/ Yii | Python<br><br>🚀 I build secure, scalable, and high-performance web & mobile applications that turn ideas into impactful digital experiences.<br><br>💻 Skills & Expertise:<br><br>Full Stack Development: PHP Laravel, Node.js, React.js, C#, Java, WordPress, Drupal<br><br>UI/UX Design: Web & Mobile Interfaces, Wireframes, Prototyping<br><br>Data Science & AI: Python, NumPy, Pandas, Power BI<br><br>Business Solutions: Secure & scalable apps that drive growth<br><br>🌟 Featured Projects:
-<br><br>[RN Prints ](https://rnprints.com/
-)<br>
+# 👩‍💻 Hi, I'm Wania Shahid
 
-<br>[Gubbacci](https://www.gubbacci.com/)<br>
-<br>[DC Early Childhttps://www.dcearlychild.org/](https://www.dcearlychild.org/)<br>
-<br>[Bella Salon Augusta](https://www.bellasalonaugusta.com/
-)<br>
-<br>[Celtic Treasure Jewellery](https://celtictreasurejewellery.com/)<br>
-<br>[SIA Group](https://www.siagroup.com/)<br>
-<br>[The Islamic Establishment](https://www.theislamicestablishment.com/)<br>
-<br>[Kasya](https://kasya.in/)<br>
-<br>[Modern Prairie](https://www.modernprairie.com/)<br>
-<br>[Rush Gears](https://www.rushgears.net/)<br>
-<br>💡 Let’s connect & create impactful solutions together!
+### Software Engineer | Backend & Full-Stack Developer | CEO @ NeuroDevix
 
+🎓 **BSCS – Data Science | Virtual University**  
+💼 **Software Engineer focused on Backend & Full-Stack Development**  
+🏢 **CEO @ NeuroDevix — IT Solutions & Software Development Company**
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/waniashahid18/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:waniashahid1818@gmail.com) 
+I’m a software engineer with hands-on experience in building secure, scalable,
+and maintainable web applications, REST APIs, database-driven systems, and
+business software solutions.
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![Code-Igniter](https://img.shields.io/badge/CodeIgniter-%23EF4223.svg?style=for-the-badge&logo=codeIgniter&logoColor=white) ![Drupal](https://img.shields.io/badge/drupal-%230678BE.svg?style=for-the-badge&logo=drupal&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+My primary focus is **backend engineering**, particularly with **Python,
+Django, PHP/Laravel, REST APIs, and relational databases**. I enjoy transforming
+real-world requirements into reliable software systems and continuously
+improving my skills in software architecture, API development, and scalable
+application design.
 
 ---
 
+## 🚀 Software Engineering Focus
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+- Backend & Full-Stack Development
+- REST API Design & Integration
+- Database Design & Management
+- Authentication & Application Security
+- Scalable Web Application Development
+- API & Database Debugging
+- Git-Based Team Development
+- Software Architecture & System Integration
+
+---
+
+## 💻 Core Tech Stack
+
+### Backend
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Django REST](https://img.shields.io/badge/Django_REST-092E20?style=for-the-badge&logo=django&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![CodeIgniter](https://img.shields.io/badge/CodeIgniter-EF4223?style=for-the-badge&logo=codeigniter&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+
+### Frontend
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+
+### Databases
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
+
+### Development Tools
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+---
+
+## 🏢 CEO @ NeuroDevix
+
+Alongside software engineering, I lead **NeuroDevix**, an IT solutions company
+focused on building modern digital products and software solutions for
+businesses.
+
+My role combines **software engineering, technical decision-making, project
+planning, solution architecture, and product delivery**.
+
+🌐 **Company Website:** https://neurodevix.com  
+📧 **Business Email:** ceo@neurodevix.com
+
+---
+
+## 🎓 Education
+
+**Bachelor of Science in Computer Science — Data Science**  
+Virtual University of Pakistan
+
+My academic background in Data Science complements my software engineering
+experience with knowledge of Python, data processing, databases, analytical
+thinking, and structured problem solving.
+
+---
+
+## 🌱 Currently Exploring
+
+- Advanced Django & Backend Architecture
+- REST API Architecture
+- Advanced Laravel Development
+- Database Optimization
+- Secure Authentication Systems
+- Scalable Software Architecture
+- System Integration
+- Production-Ready Backend Engineering
+
+---
+
+## 🤝 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Wania_Shahid-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/waniashahid18/)
+[![Instagram](https://img.shields.io/badge/Instagram-waniiiiiiaaaaa-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/waniiiiiiaaaaa/)
+[![Facebook](https://img.shields.io/badge/Facebook-Wania_Shahid-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/wania.shahid.484986)
+[![Personal Email](https://img.shields.io/badge/Personal_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:waniashahid1818@gmail.com)
+[![Business Email](https://img.shields.io/badge/CEO_Email-181717?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ceo@neurodevix.com)
+[![NeuroDevix](https://img.shields.io/badge/NeuroDevix-Website-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://neurodevix.com)
+
+---
+
+### 💡 Engineering Philosophy
+
+> **“Build software that is not only functional today, but maintainable,
+> scalable, and valuable tomorrow.”**
+
+---
+
+⭐ **Software Engineering • Backend Development • APIs • Databases • Scalable Systems**
+
+📫 **Professional Contact:** ceo@neurodevix.com
